@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="slaycommands"
+version="1.0.0"
+displayName="SLAY Commands & Minion Chests"
+description='''
+Adds /5opka (title + Golden Poop Statuette), /tsunami (5s fake water flood effect), /homelander (giant Homelander fly-in for 5s), and animated Minion Chests!
+'''
+
+[[dependencies.slaycommands]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.slaycommands]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
